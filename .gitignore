@@ -1,0 +1,10 @@
+# Compiled binaries
+kv-server
+kv-bench
+
+# Object files
+*.o
+*.dSYM/
+
+# OS files
+.DS_Store
